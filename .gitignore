@@ -1,0 +1,23 @@
+# Local tracking files
+100-day-career-sprint.md
+
+# Claude Code config
+.claude/
+
+# Extra practice problems (not for current sprint days)
+_extra/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

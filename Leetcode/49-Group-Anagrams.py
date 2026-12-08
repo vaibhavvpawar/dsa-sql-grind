@@ -41,7 +41,16 @@ class Solution:
         Expected: O(n * k) time, O(n * k) space
         """
         # TODO: Your implementation here
-        pass
+        str_map = {}
+        for s in strs:
+            key_s = ''.join(sorted(s))
+
+            if key_s not in str_map:
+                str_map[key_s] = []
+
+            str_map[key_s].append(s)
+
+        return list(str_map.values())
 
 
 if __name__ == "__main__":
